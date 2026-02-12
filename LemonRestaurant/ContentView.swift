@@ -14,7 +14,7 @@ struct ContentView: View {
                 .font(.system(size:50))
                 .foregroundStyle(.tint)
             HStack {
-                Text("Hello, Cohort 7!")
+                Text("Hello, Cohort 7!!!!")
                 Text("My first app on 101")
                     .font(.title)
                     .foregroundColor(.red)
